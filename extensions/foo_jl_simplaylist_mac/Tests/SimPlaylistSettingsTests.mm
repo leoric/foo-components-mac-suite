@@ -85,7 +85,7 @@ int main() {
         CHECK_EQ(diffSettings(base, base), 0, "nothing differs");
 
         const std::vector<FieldRow> rows = fieldRows();
-        CHECK_EQ(rows.size(), 26, "a row per field");
+        CHECK_EQ(rows.size(), 27, "a row per field");
         for (const FieldRow &row : rows) {
             g_context = row.name;
             SimPlaylistSettings changed = base;
