@@ -10,6 +10,9 @@ All notable changes to SimPlaylist will be documented in this file.
 ### Changed
 - **Clicking an album's header row or the blank space after its tracks**: A click on the header row of an album (any empty part of it), or on the album spacing below its last track (right of the album art), in List and Rows, now acts on the album's first track, as if that track's row had been clicked: it selects it (Cmd toggles it, Shift extends to it), and a double-click plays it. It used to select the whole album. Clicking the album art column still selects the whole album.
 
+### Fixed
+- **Compilations under a group pattern**: With **Use different pattern for the group** on, neighbouring tracks tagged as a compilation (`COMPILATION` or `TCMP` = 1) with different artists were all shown as one album under the first track's artist. They now group only where their header text is the same, so each artist's tracks form their own group. Playlists with a group pattern are grouped again once, as their saved layouts are not reused.
+
 ## [2.0.0] - 2026-12-08
 
 Long playlists now open at once at their place, and SimPlaylist gains three display styles, a redesigned Preferences page, header-click sorting, a group pattern and an experimental Try JL Shell card. An updated install looks and plays as before until you choose otherwise in the welcome sheet or Preferences.
